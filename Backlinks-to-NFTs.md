@@ -13,3 +13,5 @@ Building the link would result in:
 `DEEPLINK HERE`
 
 If the link is called, you will either get a QR code to scan if on desktop, or a XUMM request on your mobile. Once signed, NF will open and display the NFT.
+
+If you are backlinking into NF, please contact us and let us know. We are happy to add you to our "View on..." section inside the xApp. 
