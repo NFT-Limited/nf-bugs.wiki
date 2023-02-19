@@ -1,6 +1,6 @@
-# Linking back into Non Fungible
+# Linking back into Non Fungible (NF)
 
-We encourage people to create backlinks into Non Fungible. The process for this is straight forward, as the link structure is always the same. In order to link directly to an NFT all you need to do is building the link with the following schema:
+We encourage people to create backlinks into Non Fungible. The process for this is straightforward, as the link structure is always the same. In order to link directly to an NFT, all you need to do is build the link with the following schema:
 
 `[BASELINK GOES HERE] + NFTokenID`
 
@@ -11,3 +11,5 @@ As an example:
 Building the link would result in:
 
 `DEEPLINK HERE`
+
+If the link is called, you will either get a QR code to scan if on desktop, or a XUMM request on your mobile. Once signed, NF will open and display the NFT.
