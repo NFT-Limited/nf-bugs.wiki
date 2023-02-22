@@ -18,4 +18,4 @@ If the link is called, you will either get a QR code to scan if you are on a des
 
 If you are backlinking into NF, please contact us and let us know. We are happy to add you to our "View on..." section inside the xApp. 
 
-If you require a logo of the Non Fungible, please look at [this.](https://github.com/NFT-Limited/nf-bugs/tree/main/assets)
+If you require a logo or symbols for Non Fungible, please have a look at [this.](https://github.com/NFT-Limited/nf-bugs/tree/main/assets)
